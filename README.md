@@ -1,5 +1,5 @@
 # Tic-Tac-Toe-Game
-A classic Tic-Tac-Toe game built using HTML, CSS, and JavaScript. Play against a friend or challenge yourself!
+
 
 📜 Features (choose the ones that match your project)
 
